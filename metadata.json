@@ -1,0 +1,7 @@
+{
+  "name": "DIDACTILY cody",
+  "description": "An AI-powered assistant that builds simple, single-page web applications from a text description.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
